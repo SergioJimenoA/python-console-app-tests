@@ -1,0 +1,14 @@
+[project]
+name = "python-console-app-tests"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "typer>=0.26.3",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.20.0",
+]
